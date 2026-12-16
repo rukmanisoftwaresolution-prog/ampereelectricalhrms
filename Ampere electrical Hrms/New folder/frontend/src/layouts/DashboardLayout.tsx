@@ -57,7 +57,7 @@ export default function DashboardLayout({ children, mode, onToggleMode }: Props)
 
   const handleLogout = () => {
     dispatch(logout());
-    navigate('/login');
+    navigate('/', { replace: true });
   };
 
   const drawer = (
